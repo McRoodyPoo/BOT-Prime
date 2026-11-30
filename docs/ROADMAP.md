@@ -22,7 +22,10 @@
    pad timing, the round start / end detection in 1 HP mode, and Link's ping feed. Add the script
    that runs one bot per game instance and syncs the league between them.
 4. **Measure**: the animation-packet interval (5 or 10 frames), the local delay, whether same-machine
-   sessions are relayed.
+   sessions are relayed. mctde-Link has two opt-in log diagnostics for this, on its
+   `claude/dazzling-ramanujan-0za2hz` branch until released: `[Debug] LogPacketRates=1` (packet
+   counts and gaps per kind, once a second) and `[TruePing] LogRelayState=1` (is each peer's Steam
+   session relayed). Both need `[Settings] EnableLogging=1`.
 5. **Self-play** between the mid-roll Murakumo and the flip-roll Chaos Blade with injected, varied
    delay; saved versions; human-like partners; regular rounds against humans.
 6. **Build loop** between training blocks, from the seed builds.
@@ -33,7 +36,6 @@
 
 | What | Why |
 |---|---|
-| An empty GitHub repository for this project (the session could not create one), and the choice of name and licence | this folder currently sits on a branch of the Dark-Souls-PvP-AI fork |
 | The recordings (pushed, or the folder shared) | steps 1 and 2 |
 | How many machines and Steam accounts can run the game, and how a round resets in the arena | sets the pace of everything |
 | A pass over `docs/KING_RULES.md` marking each row "always" or "Havel Great Club only" | the always-rules list (`hollow/rules.py`) |
