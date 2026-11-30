@@ -1,0 +1,14 @@
+[project]
+name = "bot-prime"
+version = "0.1.0"
+description = "Self-play PvP bots for Dark Souls PTDE (compatible with the mctde mod): facts from the game's files, judgment from experience"
+requires-python = ">=3.10"
+license = { text = "GPL-2.0-only" }
+dependencies = ["numpy", "torch"]
+
+[project.optional-dependencies]
+game = ["evdev", "pillow"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
