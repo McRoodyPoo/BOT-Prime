@@ -2,9 +2,6 @@
 
 Self-play PvP bots for Dark Souls: Prepare to Die Edition.
 
-BOT-Prime is its own project. It is compatible with the mctde mod and is developed and tested
-against mctde's game files, arena and mctde-Link, but it is not part of mctde.
-
 These bots start with nothing in their heads. They are told the facts of the game, read from the
 game's own files, and nothing about how to fight. What wins is learned from rounds won and lost:
 against each other, against saved past versions, against partners that play like people, and from
@@ -43,9 +40,6 @@ export PTDE_DATA="/path/to/your/mctde/DATA"                            # the gam
 .venv/bin/python -m hollow.recordings recordings/*.jsonl.gz --out runs/recordings.pt
 .venv/bin/python scripts/train_toy.py --rounds 300                     # the whole stack on the test duel
 ```
-
-No game files are in this repository, and none should be committed (`.gitignore`). Recordings hold
-other players' Steam names and ids: don't publish them.
 
 ## Licence
 
